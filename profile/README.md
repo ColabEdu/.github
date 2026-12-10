@@ -3,9 +3,9 @@
 [![OPS Version](https://img.shields.io/badge/OPS%20Standard-v0.9.17-blue.svg)](https://github.com/ColabEdu/ce-specs-registry)
 [![License](https://img.shields.io/badge/OPS%20License-Apache%202.0-orange.svg)](https://github.com/ColabEdu/ce-specs-registry/blob/main/LICENSE)
 [![Documentation](https://img.shields.io/badge/Docs-colabedu.org-0ea5e9.svg)](https://colabedu.org)
-[![Platform](https://img.shields.io/badge/Platform-colabedu.net-14b8a6.svg)](https://colabedu.net)
+![Platform](https://img.shields.io/badge/colabedu.net-Coming%20Soon-slate.svg)
 
-**ColabEdu** builds open standards and sovereign AI infrastructure for education. We separate our **100% open specification ecosystem** ([colabedu.org](https://colabedu.org)) from our **institutional & government platform** ([colabedu.net](https://colabedu.net)), ensuring interoperability without vendor lock-in.
+**ColabEdu** builds open standards and sovereign AI infrastructure for education. We separate our **100% open specification ecosystem** ([colabedu.org](https://colabedu.org)) from our **institutional & government platform** (`colabedu.net` — *Coming Soon*), ensuring interoperability without vendor lock-in.
 
 ---
 
@@ -37,7 +37,7 @@ The **Open Pedagogy Specification (OPS)** treats curriculum, assessment, and did
 ## 🚀 How to Adopt & Promote Open OPS
 
 1. **Explore the Schema Registry:** Inspect and validate the canonical OPS v0.9.17 schemas in [`ColabEdu/ce-specs-registry`](https://github.com/ColabEdu/ce-specs-registry) (`pnpm test`).
-2. **Read the Docs & Live Catalog:** Browse the [OPS Whitepaper](https://colabedu.org/en/oas-spec/), the [OPS YAML Reference](https://colabedu.org/en/specs-repository/oas-yaml-reference/), and [500+ interactive lessons & exam simulations](https://colabedu.org/catalog).
+2. **Read the Docs:** Browse the [OPS Whitepaper](https://colabedu.org/en/oas-spec/) and the [OPS YAML Reference](https://colabedu.org/en/specs-repository/oas-yaml-reference/) (interactive live catalog *Coming Soon*).
 3. **Integrate Without Lock-In:** Implement OPS YAML/JSON contracts in your own LMS, LTI Advantage v1.3 tools, or open-weight LLM pipelines.
 4. **Collaborate on Standards & Inclusion:** Open issues or PRs in [`ce-specs-registry`](https://github.com/ColabEdu/ce-specs-registry) to propose new regional taxonomies, accessibility extensions, or multilingual pedagogical profiles.
 
@@ -48,5 +48,5 @@ The **Open Pedagogy Specification (OPS)** treats curriculum, assessment, and did
 | Resource | Description | Link |
 |---|---|---|
 | **OPS Registry (Open Source)** | Canonical YAML & JSON Schemas (Apache 2.0) | [github.com/ColabEdu/ce-specs-registry](https://github.com/ColabEdu/ce-specs-registry) |
-| **Open Standard & Docs** | Whitepaper, YAML Reference & Live Catalog (EN / ES) | [colabedu.org](https://colabedu.org) |
-| **ColabEdu Platform** | Sovereign AI Suite for Schools, Districts & Governments | [colabedu.net](https://colabedu.net) |
+| **Open Standard & Docs** | Whitepaper & YAML Reference (EN / ES) | [colabedu.org](https://colabedu.org) |
+| **ColabEdu Platform** | Sovereign AI Suite for Schools, Districts & Governments | `colabedu.net` *(Soon)* |
